@@ -1,0 +1,1 @@
+This section will serve as an informational for adding or removing blocks from Gutenberg.
