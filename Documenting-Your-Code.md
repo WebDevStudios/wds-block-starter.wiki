@@ -1,1 +1,0 @@
-This area will cover information about adding your own documentation for your components.
