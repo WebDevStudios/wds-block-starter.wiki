@@ -1,1 +1,0 @@
-This section will be an overview for how to create blocks.
