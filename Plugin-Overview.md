@@ -3,8 +3,11 @@ This plugin is a starting point for developing plugins for the WordPress Gutenbe
 
 # Plugin Structure Explained
 
+## wds-block-starter.php
+The [plugin index](https://github.com/WebDevStudios/wds-block-starter/blob/master/wds-block-starter.php) is where all assets are enqueued by default using [register_block_type()](https://developer.wordpress.org/reference/functions/register_block_type/).
+
 ## `/src`
-This folder is where your source code will belong. By default, an `index.js` file located at the root of this directory is used as the main entry point for Webpack. With this file we can import blocks, features, and other types of assets that may need loaded in the editor.
+This folder is where your source code is managed. By default, an `index.js` file located at the root of this directory is used as the main entry point for Webpack. With this file we can import blocks, features, and other types of assets that may need loaded in the editor.
 
 _Note: It's expected that you write in ES6 as this code will be transpiled by Webpack into the build directory._
 
