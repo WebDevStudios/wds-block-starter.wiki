@@ -1,1 +1,0 @@
-This area will cover information about how and where to include your stylesheets.
