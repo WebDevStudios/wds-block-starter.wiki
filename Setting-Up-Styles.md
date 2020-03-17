@@ -8,5 +8,5 @@ The following assets from the `/build` directory will be enqueued if they're pre
 - `editor.css` will be enqueued in the editor.
 
 ## Recommended Practices
-- Keep style grouped with the component or block
+- Keep styles grouped with components or block
 - Be mindful of how styles will work in coordination with a WordPress theme
