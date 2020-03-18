@@ -3,7 +3,7 @@ This plugin is a baseline for creating Gutenberg projects. To get started follow
 
 ## Getting Started
 1. In the command line navigate to `wp-content/plugins` and clone this repo using `git clone git@github.com:WebDevStudios/wds-block-starter.git`.
-2. Next `cd` into `wds-block-starter`. Before moving forward if you need to rename the plugin follow the [Updating Plugin Name](#updating-plugin-name) instructions.
+2. Next `cd` into `wds-block-starter`. Before moving forward if you need to rename the plugin follow the **Updating Plugin Name** (see section below) instructions.
 3. Run `composer install` to setup coding standards and vendor dependencies.
 4. Run `npm i && npm run build` to install dependencies and generate assets.
 5. Activate the plugin and begin development.
