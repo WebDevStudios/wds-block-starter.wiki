@@ -1,3 +1,6 @@
+For helpful resources working with Gutenberg checkout out the links below.
+
+- [Gutenberg Handbook](https://developer.wordpress.org/block-editor/)
 - [WP Core Components](https://developer.wordpress.org/block-editor/components/)
 - [WP Core Packages](https://developer.wordpress.org/block-editor/packages/) 
 - [WP Core Packages on NPM](https://www.npmjs.com/org/wordpress)
